@@ -1,0 +1,55 @@
+{
+    "HomePage": {
+        "title": "Exquisite Egyptian Craftsmanship",
+        "subtitle": "Discover the soul of Egypt in every weave.",
+        "newArrivals": "New Arrivals",
+        "featuredPieces": "Featured Pieces"
+    },
+    "Navigation": {
+        "home": "Home",
+        "collections": "Collections",
+        "about": "About",
+        "heritage": "Heritage",
+        "contact": "Contact",
+        "trackOrder": "Track Order",
+        "search": "Search",
+        "cart": "Cart"
+    },
+    "Common": {
+        "loading": "Loading...",
+        "error": "Something went wrong"
+    },
+    "NotFound": {
+        "title": "Page Not Found",
+        "description": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+        "returnHome": "Return Home",
+        "browseCollections": "Browse Collections"
+    },
+    "Footer": {
+        "description": "Authentic handwoven rugs crafted by Egyptian artisans, bringing history and elegance to your home.",
+        "collections": "Collections",
+        "company": "Company",
+        "connect": "Connect",
+        "rights": "All rights reserved.",
+        "links": {
+            "persian": "Persian Style",
+            "moroccan": "Moroccan Style",
+            "vintage": "Vintage",
+            "modern": "Modern",
+            "artisans": "Our Artisans"
+        }
+    },
+    "AboutPage": {
+        "title": "Our Story",
+        "subtitle": "Preserving the ancient art of handweaving, one rug at a time.",
+        "exploreHeritage": "Explore Our Heritage",
+        "mission": "Our Mission",
+        "missionDesc": "At HandWeavely, we believe that every rug tells a story. We work directly with master weavers to bring you heirloom-quality pieces that carry generations of artisan knowledge.",
+        "ethical": "Ethical Sourcing",
+        "ethicalDesc": "We work directly with artisan communities, ensuring fair wages and preserving traditional craftsmanship for future generations.",
+        "sustainability": "Sustainability",
+        "sustainabilityDesc": "Every material is carefully sourced from sustainable suppliers who share our commitment to environmental responsibility.",
+        "preservation": "Cultural Preservation",
+        "preservationDesc": "Each purchase supports the continuation of weaving traditions that have been passed down through centuries."
+    }
+}

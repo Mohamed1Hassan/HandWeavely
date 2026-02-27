@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: #F4F1EA;
+    --foreground: #2B2B2B;
+}
+
+body {
+    color: var(--foreground);
+    background: var(--background);
+    font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px; /* For horizontal scrollbars */
+}
+
+::-webkit-scrollbar-track {
+    background: #F4F1EA; /* Cream colored track */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C49A6C; /* Antique Gold */
+    border-radius: 5px;
+    border: 2px solid #F4F1EA; /* Adds a bit of space around the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #A65A3A; /* Terracotta on hover */
+}
